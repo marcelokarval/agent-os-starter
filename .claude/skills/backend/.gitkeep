@@ -1,0 +1,19 @@
+# Backend Skills
+
+Esta pasta armazena skills relacionados a backend:
+- Configurações de banco de dados
+- APIs e integrações
+- Filas de tarefas (Celery, etc.)
+- Cache e performance
+- Segurança
+
+## Como criar um skill
+
+Use `/retrospective backend nome-do-skill` ou crie manualmente:
+
+```
+backend/
+└── nome-do-skill/
+    ├── SKILL.md
+    └── plugin.json
+```

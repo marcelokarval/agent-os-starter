@@ -1,0 +1,12 @@
+# DevOps Skills
+
+Esta pasta armazena skills relacionados a DevOps:
+- Docker e containers
+- CI/CD
+- Deploy e infraestrutura
+- Monitoramento
+- Configuração de ambiente
+
+## Como criar um skill
+
+Use `/retrospective devops nome-do-skill` ou crie manualmente.

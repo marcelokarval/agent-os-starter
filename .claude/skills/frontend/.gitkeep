@@ -1,0 +1,12 @@
+# Frontend Skills
+
+Esta pasta armazena skills relacionados a frontend:
+- Componentes e UI
+- State management
+- Build e bundling
+- CSS e estilização
+- Testes de UI
+
+## Como criar um skill
+
+Use `/retrospective frontend nome-do-skill` ou crie manualmente.

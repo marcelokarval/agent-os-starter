@@ -1,0 +1,11 @@
+# Integration Skills
+
+Esta pasta armazena skills relacionados a integrações:
+- APIs de terceiros (Stripe, AWS, etc.)
+- Webhooks
+- OAuth e autenticação externa
+- SDKs e clients
+
+## Como criar um skill
+
+Use `/retrospective integrations nome-do-skill` ou crie manualmente.
